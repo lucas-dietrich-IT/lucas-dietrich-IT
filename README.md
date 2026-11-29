@@ -1,5 +1,5 @@
 <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=lucas-dietrich-it"><picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pixel-room?username=lucas-dietrich-it&mode=light&v=2026-11-11" />
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pixel-room?username=lucas-dietrich-it&mode=light&v=2026-11-29" />
   <img src="https://www.gitskins.com/api/section/pixel-room?username=lucas-dietrich-it&mode=dark&v=2026-11-11" width="100%" alt="Lucas's pixel studio" />
 </picture></a>
 <div align="center">
