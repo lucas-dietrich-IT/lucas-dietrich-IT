@@ -1,8 +1,32 @@
-<div align="center"> <picture> <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/hero?username=lucas-dietrich-it&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F82024837%3Fu%3Db13df4ec25af3de38dc2d7f22c5a9ae5420f43fd%26v%3D4&variant=living-identity&label=Lucas&v=wow-living-identity-1&mode=light" /> <img src="https://www.gitskins.com/api/section/hero?username=lucas-dietrich-it&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F82024837%3Fu%3Db13df4ec25af3de38dc2d7f22c5a9ae5420f43fd%26v%3D4&variant=living-identity&label=Lucas&v=wow-living-identity-1&mode=dark" width="100%" alt="Lucas animated Living Identity portrait and ASCII name" /> </picture> <p><strong>IT Support Technician in training</strong> · Québec City, Canada</p> <p>Learning Microsoft 365 administration hands-on, one lab at a time.</p> <p><a href="https://github.com/lucas-dietrich-it">GitHub</a></p> </div> <p align="center"><sub>✦ ───────────────────────────── ✦</sub></p> <h2>About me</h2> <table width="100%" style="display:table;width:100%;table-layout:fixed;"> <tr> <td width="62%" valign="top"><p>I'm building a Microsoft 365 homelab to practice what IT support teams do every day: managing users, securing access and keeping devices compliant.</p><p><strong>Focus:</strong> <code>Microsoft Intune · Entra ID · CompTIA A+</code></p><p><sub>3 years of customer-facing experience · French (native) · English (intermediate) · Open to help desk &amp; IT support roles.</sub></p></td> <td width="38%" valign="top"><p><code>LIVE SIGNAL</code></p><p><strong>2</strong> repos<br /><strong>30</strong> contributions</p></td> </tr> </table> <p align="center"><sub>✦ ───────────────────────────── ✦</sub></p> <h2>What I'm working on</h2> <picture> <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/highlights?username=lucas-dietrich-it&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F82024837%3Fu%3Db13df4ec25af3de38dc2d7f22c5a9ae5420f43fd%26v%3D4&items=Microsoft%20Intune%3A%3ADevice%20enrollment%2C%20compliance%20%26%20apps%7CEntra%20ID%3A%3AUsers%2C%20groups%2C%20roles%20%26%20licenses%7CCompTIA%20A%2B%3A%3ACurrently%20studying&variant=wow&v=wow-highlights-1&mode=light" /> <img src="https://www.gitskins.com/api/section/highlights?username=lucas-dietrich-it&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F82024837%3Fu%3Db13df4ec25af3de38dc2d7f22c5a9ae5420f43fd%26v%3D4&items=Microsoft%20Intune%3A%3ADevice%20enrollment%2C%20compliance%20%26%20apps%7CEntra%20ID%3A%3AUsers%2C%20groups%2C%20roles%20%26%20licenses%7CCompTIA%20A%2B%3A%3ACurrently%20studying&variant=wow&v=wow-highlights-1&mode=dark" width="100%" alt="Lucas homelab highlights: Intune, Entra ID, CompTIA A+" /> </picture>
+<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=lucas-dietrich-it"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pixel-room?username=lucas-dietrich-it&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/pixel-room?username=lucas-dietrich-it&mode=dark&v=2026-11-11" width="100%" alt="Lucas's pixel studio" />
+</picture></a>
 
-Microsoft 365 homelab
+<sub>The window shows the weather in Québec right now. The monitor scrolls my latest commits; the shelf holds a book for each language I write.</sub>
 
-Entra ID: creating users and groups, assigning roles and licenses
-Intune: enrolling devices, compliance and configuration policies, deploying apps
-CompTIA A+: studying hardware, operating systems, networking and troubleshooting
-<p align="center"><sub>✦ ───────────────────────────── ✦</sub></p> 
+<a href="https://github.com/lucas-dietrich-it">GitHub</a>
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/studio-about?username=lucas-dietrich-it&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/studio-about?username=lucas-dietrich-it&mode=dark&v=2026-11-11" width="100%" alt="About Lucas: Product-minded developer" />
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pixel-hud?username=lucas-dietrich-it&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/pixel-hud?username=lucas-dietrich-it&mode=dark&v=2026-11-11" width="100%" alt="Commits, pull requests, stars and best streak" />
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pixel-header?username=lucas-dietrich-it&title=%3E+Projects&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/pixel-header?username=lucas-dietrich-it&title=%3E+Projects&mode=dark&v=2026-11-11" width="100%" alt="Projects" />
+</picture>
+
+<a href="https://github.com/lucas-dietrich-IT/lucas-dietrich-IT"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pixel-card?username=lucas-dietrich-it&i=0&r=lucas-dietrich-IT&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/pixel-card?username=lucas-dietrich-it&i=0&r=lucas-dietrich-IT&mode=dark&v=2026-11-11" width="49%" alt="lucas-dietrich-IT: My GitHub profile" /></picture></a> <a href="https://github.com/lucas-dietrich-IT/Microsoft-Intune-HomeLab"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pixel-card?username=lucas-dietrich-it&i=1&r=Microsoft-Intune-HomeLab&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/pixel-card?username=lucas-dietrich-it&i=1&r=Microsoft-Intune-HomeLab&mode=dark&v=2026-11-11" width="49%" alt="Microsoft-Intune-HomeLab: Mise en pratique sur Microsoft Intune" /></picture></a>
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/studio-log?username=lucas-dietrich-it&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/studio-log?username=lucas-dietrich-it&mode=dark&v=2026-11-11" width="100%" alt="The last 26 weeks of contributions, the streak and the year" />
+</picture>
+
+<sub>Pixel Studio · made with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=lucas-dietrich-it">GitSkins</a></sub>
