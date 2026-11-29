@@ -1,53 +1,100 @@
-<h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm Lucas</h1>
-
-<img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
-
-## 📌 About Me
-- 💡 <em><em>✏️ A sentence about you and what you do.</em></em>
-
-## 📊 GitHub Stats & Trophies
-<p align="center">
-  <!-- <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=lucas-dietrich-it"><img src="https://www.gitskins.com/api/section/stats?username=lucas-dietrich-it&theme=github-dark&mode=dark" alt="lucas-dietrich-it's GitHub Stats" width="49%" /></a> -->
-  <img src="https://streak-stats.demolab.com/?user=lucas-dietrich-it&theme=nightowl&hide_border=true&cache_seconds=86400" alt="lucas-dietrich-it's GitHub Streak"  />
-</p>
-
-<!-- <p align="center">
-  <img src="https://www.gitskins.com/api/section/stack?username=lucas-dietrich-it&theme=github-dark&mode=dark" alt="Top Languages" />
-</p> -->
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/stats?username=lucas-dietrich-it&theme=github-dark&mode=dark" alt="Lucas's GitHub Trophies" />
-</p>
-<p align="center">
-  <img height="280em" src="https://www.gitskins.com/api/section/heatmap?username=lucas-dietrich-it&theme=github-dark&mode=dark" alt="lucas-dietrich-it's Activity Graph" />
-</p>
-
-## 🛠️ Languages & Tools
-
-> ## Programming Languages
-<p align="center">  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="48" height="48" style="margin: 4px;" /> </p>
-
-> ## Frontend
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="48" height="48" style="margin: 4px;" /> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="Next.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="Tailwind CSS" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain.svg" alt="Bootstrap" width="48" height="48" style="margin: 4px;" /></p>
-
-> ## Backend
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg" alt="Express.js" width="48" height="48" style="margin: 4px;" /></p>
-
-> ## Database
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg" alt="Redis" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="SQLite" width="48" height="48" style="margin: 4px;" /></p>
-
-> ## DevOps & Cloud
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="Kubernetes" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/amazon_aws/amazon_aws-icon.svg" alt="AWS" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="Google Cloud" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="Azure" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="Jenkins" width="48" height="48" style="margin: 4px;" /></p>
-
-> ## Tools
-<p align="center"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-icon.svg" alt="VS Code" width="48" height="48" style="margin: 4px;" /> </p>
-
-## 🔗 Connect with Me
-<p align="center"><a href="https://www.linkedin.com/in/your-handle" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/LinkedIN.svg" alt="LinkedIN" width="40" height="40" style="margin: 0 8px;"/></a> <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=jyotirmaybiswas.workspace@gmail.com&amp;su=Connecting%20with%20Lucas" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Gmail.svg" alt="Gmail" width="40" height="40" style="margin: 0 8px;"/></a></p>
-
 <div align="center">
-  <!---->
+
+<p><sub>WOW PROFILE · LUCAS-DIETRICH-IT · LIVE</sub></p>
+
+<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=lucas-dietrich-it"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/hero?username=lucas-dietrich-it&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F82024837%3Fu%3Db13df4ec25af3de38dc2d7f22c5a9ae5420f43fd%26v%3D4&variant=living-identity&label=Lucas&v=wow-living-identity-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/hero?username=lucas-dietrich-it&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F82024837%3Fu%3Db13df4ec25af3de38dc2d7f22c5a9ae5420f43fd%26v%3D4&variant=living-identity&label=Lucas&v=wow-living-identity-1&mode=dark" width="100%" alt="Lucas animated Living Identity portrait and ASCII name" />
+</picture></a>
+<p><strong>Product-minded developer</strong> · Québec</p>
+<p>Building useful things and sharing the work in public.</p>
+<p><a href="https://github.com/lucas-dietrich-it">GitHub</a></p>
 </div>
 
-<p align="center"><sub>Lucas</sub></p>
+<p align="center"><sub>✦ ───────────────────────────── ✦</sub></p>
 
-<p align="center"><sub>Lucas · <a href="https://www.gitskins.com/readme-generator?template=community-data-science-5h56">Data Science</a> template by <a href="https://www.gitskins.com/creators/Jyotirmay-ai">@Jyotirmay-ai</a> · generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=lucas-dietrich-it">GitSkins</a></sub></p>
+<h2>Identity, with signal</h2>
+
+<table width="100%" style="display:table;width:100%;table-layout:fixed;">
+<tr>
+<td width="62%" valign="top"><p>Building useful things and sharing the work in public.</p><p><strong>Focus:</strong> `shipping useful work`</p><p><sub>Thoughtful collaboration, ambitious products, and useful open source.</sub></p></td>
+<td width="38%" valign="top"><p><code>LIVE SIGNAL</code></p><p><strong>2</strong> repos<br /><strong>0</strong> stars<br /><strong>30</strong> contributions<br /><strong>0</strong> followers</p></td>
+</tr>
+</table>
+
+<p align="center"><sub>✦ ───────────────────────────── ✦</sub></p>
+
+<h2>What moves the work</h2>
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/highlights?username=lucas-dietrich-it&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F82024837%3Fu%3Db13df4ec25af3de38dc2d7f22c5a9ae5420f43fd%26v%3D4&items=Product-minded%20developer%3A%3AA%20point%20of%20view%20shaped%20by%20shipped%20work%7C2%20public%20repositories%3A%3AA%20body%20of%20work%20in%20motion%7C0%20stars%3A%3ACommunity%20signal%20around%20the%20work&variant=wow&v=wow-highlights-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/highlights?username=lucas-dietrich-it&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F82024837%3Fu%3Db13df4ec25af3de38dc2d7f22c5a9ae5420f43fd%26v%3D4&items=Product-minded%20developer%3A%3AA%20point%20of%20view%20shaped%20by%20shipped%20work%7C2%20public%20repositories%3A%3AA%20body%20of%20work%20in%20motion%7C0%20stars%3A%3ACommunity%20signal%20around%20the%20work&variant=wow&v=wow-highlights-1&mode=dark" width="100%" alt="Lucas animated profile highlights" />
+</picture>
+
+<p align="center"><sub>Positioning is useful when the proof is close behind it.</sub></p>
+
+<p align="center"><sub>✦ ───────────────────────────── ✦</sub></p>
+
+<h2>The tools behind the signal</h2>
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stack?username=lucas-dietrich-it&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F82024837%3Fu%3Db13df4ec25af3de38dc2d7f22c5a9ae5420f43fd%26v%3D4&variant=wow&v=wow-stack-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/stack?username=lucas-dietrich-it&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F82024837%3Fu%3Db13df4ec25af3de38dc2d7f22c5a9ae5420f43fd%26v%3D4&variant=wow&v=wow-stack-1&mode=dark" width="100%" alt="Lucas animated technology stack" />
+</picture>
+
+<p align="center"><sub>Open source · chosen for the work, not the trend</sub></p>
+
+<p align="center"><sub>✦ ───────────────────────────── ✦</sub></p>
+
+<h2>Built, shipped, shared</h2>
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=lucas-dietrich-it&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F82024837%3Fu%3Db13df4ec25af3de38dc2d7f22c5a9ae5420f43fd%26v%3D4&repos=lucas-dietrich-it%2Flucas-dietrich-IT%2Clucas-dietrich-it%2FMicrosoft-Intune-HomeLab&variant=wow&v=wow-projects-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/projects?username=lucas-dietrich-it&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F82024837%3Fu%3Db13df4ec25af3de38dc2d7f22c5a9ae5420f43fd%26v%3D4&repos=lucas-dietrich-it%2Flucas-dietrich-IT%2Clucas-dietrich-it%2FMicrosoft-Intune-HomeLab&variant=wow&v=wow-projects-1&mode=dark" width="100%" alt="Lucas animated project constellation" />
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=lucas-dietrich-it&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F82024837%3Fu%3Db13df4ec25af3de38dc2d7f22c5a9ae5420f43fd%26v%3D4&repos=lucas-dietrich-it%2Flucas-dietrich-IT%2Clucas-dietrich-it%2FMicrosoft-Intune-HomeLab&variant=wow-timeline&v=wow-timeline-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/projects?username=lucas-dietrich-it&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F82024837%3Fu%3Db13df4ec25af3de38dc2d7f22c5a9ae5420f43fd%26v%3D4&repos=lucas-dietrich-it%2Flucas-dietrich-IT%2Clucas-dietrich-it%2FMicrosoft-Intune-HomeLab&variant=wow-timeline&v=wow-timeline-1&mode=dark" width="100%" alt="Lucas animated project launch timeline" />
+</picture>
+
+<table width="100%">
+<tr>
+<td width="50%" valign="top"><p><strong><a href="https://github.com/lucas-dietrich-IT/lucas-dietrich-IT">lucas-dietrich-IT</a></strong></p><p>My GitHub profile</p><p><sub>Open source · ⭐ 0</sub></p></td>
+<td width="50%" valign="top"><p><strong><a href="https://github.com/lucas-dietrich-IT/Microsoft-Intune-HomeLab">Microsoft-Intune-HomeLab</a></strong></p><p>Mise en pratique sur Microsoft Intune</p><p><sub>Open source · ⭐ 0</sub></p></td>
+</tr>
+</table>
+
+<p align="center"><sub>✦ ───────────────────────────── ✦</sub></p>
+
+<h2>Momentum, made visible</h2>
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=lucas-dietrich-it&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F82024837%3Fu%3Db13df4ec25af3de38dc2d7f22c5a9ae5420f43fd%26v%3D4&variant=wow&v=wow-stats-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/stats?username=lucas-dietrich-it&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F82024837%3Fu%3Db13df4ec25af3de38dc2d7f22c5a9ae5420f43fd%26v%3D4&variant=wow&v=wow-stats-1&mode=dark" width="100%" alt="Lucas animated GitHub signal" />
+</picture>
+
+<p align="center"><sub>✦ ───────────────────────────── ✦</sub></p>
+
+<h2>The trail behind the work</h2>
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=lucas-dietrich-it&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F82024837%3Fu%3Db13df4ec25af3de38dc2d7f22c5a9ae5420f43fd%26v%3D4&variant=wow&v=wow-heatmap-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/heatmap?username=lucas-dietrich-it&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F82024837%3Fu%3Db13df4ec25af3de38dc2d7f22c5a9ae5420f43fd%26v%3D4&variant=wow&v=wow-heatmap-1&mode=dark" width="100%" alt="Lucas contribution energy field" />
+</picture>
+
+<p align="center"><sub>1 day current streak · 4 active days</sub></p>
+
+<p align="center"><sub>✦ ───────────────────────────── ✦</sub></p>
+
+<div align="center">
+<p><sub>KEEP THE SIGNAL MOVING</sub></p>
+<h2>Make something worth noticing</h2>
+<p>I like working with people who care about craft, context, and shipping the useful version.</p>
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/social?username=lucas-dietrich-it&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F82024837%3Fu%3Db13df4ec25af3de38dc2d7f22c5a9ae5420f43fd%26v%3D4&variant=wow&v=wow-social-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/social?username=lucas-dietrich-it&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F82024837%3Fu%3Db13df4ec25af3de38dc2d7f22c5a9ae5420f43fd%26v%3D4&variant=wow&v=wow-social-1&mode=dark" width="100%" alt="Lucas contact links" />
+</picture>
+<p><a href="https://github.com/lucas-dietrich-it">GitHub</a></p>
+<p><sub>Lucas · Wow Profile generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=lucas-dietrich-it">GitSkins</a></sub></p>
+</div>
