@@ -12,11 +12,13 @@ jobs:
   bascule:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
+        with:
+          ref: main
 
       - name: Choisir la scène selon l'heure à Québec
         run: |
-          HEURE=$(TZ=America/Montreal date +%-H)
+          HEURE=$(TZ=America/Toronto date +%-H)
           if [ "$HEURE" -ge 7 ] && [ "$HEURE" -lt 18 ]; then
             cp assets/lucas-jour.svg lucas-profil.svg
           else
@@ -28,4 +30,8 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add lucas-profil.svg
-          git diff --cached --quiet || (git commit -m "Passage jour/nuit" && git push)
+          if ! git diff --cached --quiet; then
+            git commit -m "Passage jour/nuit"
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi
