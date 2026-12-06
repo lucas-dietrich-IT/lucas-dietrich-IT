@@ -6,7 +6,7 @@
 
 <br><br>
 
-### Salut, moi c'est Lucas
+## Salut, moi c'est Lucas
 
 **Technicien en support informatique en formation** · Québec, Canada
 
