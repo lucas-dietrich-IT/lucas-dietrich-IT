@@ -1,9 +1,26 @@
-<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=lucas-dietrich-it"><picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pixel-room?username=lucas-dietrich-it&mode=light&v=2026-11-29" />
-  <img src="https://www.gitskins.com/api/section/pixel-room?username=lucas-dietrich-it&mode=dark&v=2026-11-11" width="100%" alt="Lucas's pixel studio" />
-</picture></a>
-<div align="center">
-<sub>The window shows the weather in Québec right now. The monitor scrolls my latest commits; the shelf holds a book for each language I write.</sub>
-  <p>   </p>
+<img src="lucas-profil.svg" width="100%" alt="Lucas's pixel help desk — day and night, following Québec time"> <div align="center">
 
-<p><strong>IT Support Technician in training</strong> · Québec City, Canada</p> <p>Learning Microsoft 365 administration hands-on, one lab at a time.</p> </div> <p align="center"><sub>✦ ───────────────────────────── ✦</sub></p>
+<sub>The room follows Québec time: by day the cat does its rounds, by night it sleeps. On screen, the classic help desk tickets.</sub>
+
+<br><br>
+
+Hi, I'm Lucas
+
+IT Support Technician in training · Québec City, Canada
+
+Learning Microsoft 365 administration hands-on, one lab at a time.
+
+<br>
+
+Afficher l’image Afficher l’image Afficher l’image Afficher l’image
+
+</div> <p align="center"><sub>✦ ───────────────────────────── ✦</sub></p>
+Right now
+Building NexaTech, a fictional company home lab to practice onboarding, help desk and offboarding with Intune and Entra ID
+Learning Linux fundamentals on the side
+Long-term goal: cybersecurity
+Background
+Career switch from audiovisual production (Bachelor, Ynov Toulouse)
+3+ years of customer-facing work: patient, clear and calm with users
+French (native) · English
+<p align="center"><sub>✦ ───────────────────────────── ✦</sub></p>
