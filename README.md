@@ -1,26 +1,38 @@
-<img src="lucas-profil.svg" width="100%" alt="Lucas's pixel help desk — day and night, following Québec time"> <div align="center">
+<img src="lucas-profil.svg" width="100%" alt="Le bureau help desk de Lucas en pixel art, de jour et de nuit, à l'heure de Québec">
 
-<sub>The room follows Québec time: by day the cat does its rounds, by night it sleeps. On screen, the classic help desk tickets.</sub>
+<div align="center">
+
+<sub>La pièce suit l'heure de Québec : le jour, le chat fait sa ronde ; la nuit, il dort. À l'écran, les grands classiques du help desk.</sub>
 
 <br><br>
 
-Hi, I'm Lucas
+### Salut, moi c'est Lucas
 
-IT Support Technician in training · Québec City, Canada
+**Technicien en support informatique en formation** · Québec, Canada
 
-Learning Microsoft 365 administration hands-on, one lab at a time.
+J'apprends l'administration Microsoft 365 par la pratique, un lab à la fois.
 
 <br>
 
-Afficher l’image Afficher l’image Afficher l’image Afficher l’image
+![Windows 11 Pro](https://img.shields.io/badge/Windows%2011%20Pro-0078D4?style=for-the-badge)
+![Intune](https://img.shields.io/badge/Intune-0B2545?style=for-the-badge)
+![Entra ID](https://img.shields.io/badge/Entra%20ID-2E7D4F?style=for-the-badge)
+![Linux](https://img.shields.io/badge/Linux-3B4066?style=for-the-badge)
 
-</div> <p align="center"><sub>✦ ───────────────────────────── ✦</sub></p>
-Right now
-Building NexaTech, a fictional company home lab to practice onboarding, help desk and offboarding with Intune and Entra ID
-Learning Linux fundamentals on the side
-Long-term goal: cybersecurity
-Background
-Career switch from audiovisual production (Bachelor, Ynov Toulouse)
-3+ years of customer-facing work: patient, clear and calm with users
-French (native) · English
+</div>
+
+<p align="center"><sub>✦ ───────────────────────────── ✦</sub></p>
+
+### En ce moment
+
+- Je construis **[NexaTech](https://github.com/lucas-dietrich-it/NOM-DU-DEPOT)**, une entreprise fictive qui me sert de home lab pour pratiquer l'onboarding, le help desk et l'offboarding avec Intune et Entra ID
+- J'apprends les bases de Linux en parallèle
+- Objectif à long terme : **la cybersécurité**
+
+### Parcours
+
+- Reconversion depuis l'audiovisuel (bachelor, Ynov Toulouse)
+- Plus de 3 ans de contact client : patient, clair et calme avec les utilisateurs
+- Français (langue maternelle) · Anglais
+
 <p align="center"><sub>✦ ───────────────────────────── ✦</sub></p>
