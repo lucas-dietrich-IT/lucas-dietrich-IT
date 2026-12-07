@@ -2,8 +2,9 @@ name: Jour / nuit (heure de Québec)
 
 on:
   schedule:
-    - cron: "7 * * * *"   # vérifie toutes les heures
-  workflow_dispatch:       # bouton pour le lancer à la main
+    - cron: "17 * * * *"               # passage de secours, toutes les heures
+    - cron: "*/10 11,12,22,23 * * *"   # toutes les 10 min autour de 7 h et 18 h (heure de Québec)
+  workflow_dispatch:
 
 permissions:
   contents: write
