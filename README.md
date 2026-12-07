@@ -10,7 +10,7 @@
 
 **Technicien en support informatique en formation** · Québec, Canada
 
-J'apprends l'administration Microsoft 365 par la pratique, un lab à la fois.
+J'apprends l'administration Microsoft 365 par la pratique.
 
 <br>
 
@@ -26,8 +26,7 @@ J'apprends l'administration Microsoft 365 par la pratique, un lab à la fois.
 ### En ce moment
 
 - Je construis **[NexaTech](https://github.com/lucas-dietrich-it/NOM-DU-DEPOT)**, une entreprise fictive qui me sert de home lab pour pratiquer l'onboarding, le help desk et l'offboarding avec Intune et Entra ID
-- J'apprends les bases de Linux en parallèle
-- Objectif à long terme : **la cybersécurité**
+- J'apprends la certification CompTIA A+
 
 ### Parcours
 
